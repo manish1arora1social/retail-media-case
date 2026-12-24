@@ -4,7 +4,7 @@ An interactive business case: should a large Indian omnichannel retailer launch 
 
 **Demo with fictional data.** The retailer does not exist. No figure comes from a real company or market report. Money is in ₹ crore (1 crore = 10 million).
 
-**Live page:** https://manishatwork.pages.dev/retail-media
+**Live page:** https://manishvka.pages.dev/retail-media
 
 ![One-page answer](docs/screenshots/1-answer-desktop.png)
 
