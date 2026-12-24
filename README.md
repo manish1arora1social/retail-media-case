@@ -29,7 +29,7 @@ An interactive business case: should a large Indian omnichannel retailer launch 
 ## How it is built
 
 - One file, `index.html`, holds the page, the styles, the fonts and the model.
-- There is no backend, no tracking and no build step. Open the file in a browser to run it.
+- There is no backend and no build step. The live host adds its own visit counter. Open the file in a browser to run it.
 - `node tools/check.mjs` checks that the numbers add up.
 
 Built by [Manish Arora](https://www.linkedin.com/in/manishvka). Fonts: Inter and Instrument Serif, under the SIL Open Font License.
