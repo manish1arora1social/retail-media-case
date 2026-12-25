@@ -120,7 +120,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .g-scale{display:grid;grid-template-columns:repeat(3,1fr);font-size:12px;color:var(--muted)}
 .g-row small{color:var(--muted);font-size:12px}
 .foot{padding-top:24px;padding-bottom:40px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
-.foot a{color:inherit}
+.foot a{color:inherit}#industry a{color:var(--accent)}
 @media(min-width:700px){
   .kpis{grid-template-columns:repeat(4,1fr)}.kpi{border-bottom:0;padding:24px 16px 24px 0}.kpi+.kpi{padding-left:24px;border-left:1px solid var(--line)}
   .kpi-v{font-size:32px;line-height:42px}.title{font-size:42px}.answer{font-size:36px}
@@ -136,7 +136,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <header class="top">
   <div class="wrap top-row">
     <div><h1 class="title">Retail Media Business Case</h1>
-    <p class="demo-note">Should a large Indian omnichannel retailer launch its own ads business? Built by Manish Arora. The retailer and every figure are fictional. Money is in ₹ crore (1 crore = 10 million).</p></div>
+    <p class="demo-note">Should a large Indian omnichannel retailer launch its own ads business? Built by Manish Arora. The retailer and every figure in the case are fictional. Real industry figures appear only in the Industry check. Money is in ₹ crore (1 crore = 10 million).</p></div>
     <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch colour theme"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M13.2 9.6A5.6 5.6 0 0 1 6.4 2.8a5.6 5.6 0 1 0 6.8 6.8z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></button>
   </div>
   <nav class="wrap tabs" aria-label="Sections"><div class="tabs-list" id="tabs">
@@ -153,7 +153,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     <div><div class="head"><h3>Three reasons</h3></div><ol class="reasons" id="reasons"></ol></div>
     <div class="card"><h3>Decision needed from the board</h3><ul id="decision"></ul></div>
   </div>
-  <div class="grid"><div class="card"><h3>From my own work</h3><p><span class="ph">[Real result: confirm with Manish]</span></p></div></div>
+  <div class="grid"><div><div class="head"><h3>Industry check</h3><p>These are real, published figures. They are not my results, and none of them feeds the model.</p></div><table class="stack" id="industry"><thead><tr><th>Topic</th><th>Industry figure</th><th>Source</th><th>In this demo</th></tr></thead><tbody><tr><th>New money</th><td data-l="Industry">60% to 70% of US retail media revenue in 2026 was forecast to be new spending.</td><td data-l="Source"><span><a href="https://www.bcg.com/publications/2022/how-media-is-shaping-retail" target="_blank" rel="noopener">BCG, March 2022</a></span></td><td data-l="This demo">70%, the top of that range</td></tr><tr><th>Doubt about new money</th><td data-l="Industry">Only 31% of retail media leaders in a US survey strongly agree that their revenue is new.</td><td data-l="Source"><span><a href="https://www.thedrum.com/opinion/kiri-masters-should-retail-media-get-back-to-what-it-does-best-1" target="_blank" rel="noopener">The Drum, October 2026</a></span></td><td data-l="This demo">This is why the pilot tests new money first</td></tr><tr><th>Profit margin</th><td data-l="Industry">50% to 70% operating margin for retail media networks.</td><td data-l="Source"><span><a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/commerce-media-the-new-force-transforming-advertising" target="_blank" rel="noopener">McKinsey, July 2022</a></span></td><td data-l="This demo">31%, after taking out moved money</td></tr><tr><th>Market in India</th><td data-l="Industry">₹17,601 crore spent on e-retail ads in 2025, up about 56%.</td><td data-l="Source"><span><a href="https://www.exchange4media.com/digital-news/2026inreview-how-retail-media-moved-beyond-performance-marketing-161253.html" target="_blank" rel="noopener">Dentsu-e4m report, via exchange4media, December 2026</a></span></td><td data-l="This demo">A fictional ₹16,200 crore in year 5</td></tr></tbody></table></div></div>
 </section>
 
 <section class="view" id="v-sizing" hidden>
@@ -169,7 +169,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <section class="view" id="v-model" hidden>
   <h2 class="view-title">How the ads business makes money</h2>
   <p class="view-sub">Four ad formats, sold to two kinds of advertiser. The simple, high-margin formats go first.</p>
-  <div class="grid"><div><div class="head"><h3>Ad formats and pricing</h3></div><table id="fmtTable" class="stack"></table></div></div>
+  <div class="grid"><div><div class="head"><h3>Ad formats and pricing</h3><p>Off-site ads add reach, but no profit in the base case. Of each ₹100, ₹70 pays for media and ₹30 is counted as money moved from trade support.</p></div><table id="fmtTable" class="stack"></table></div></div>
   <div class="grid two">
     <div><div class="head"><h3>Year 5 revenue by format</h3><p id="fmtSub"></p></div><div id="fmtSplit"></div></div>
     <div><div class="head"><h3>Year 5 revenue by advertiser</h3><p>Shares come from the bottom-up estimate.</p></div><div id="advSplit"></div></div>
@@ -246,7 +246,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
     </tbody></table></div>
     <div><div class="head"><h3>Main assumptions, all fictional</h3></div><table id="assume"></table></div>
   </div>
-  <div class="grid"><div class="card"><h3>These numbers are fictional</h3><ul><li>The retailer does not exist, and no figure comes from a real company or market report.</li><li>The case shows how I structure a decision. It is not a forecast.</li><li>A similar piece of my real work: <span class="ph">[Real result: confirm with Manish]</span></li></ul></div></div>
+  <div class="grid"><div class="card"><h3>These numbers are fictional</h3><ul><li>The retailer does not exist, and no number in the model comes from a real company or market report.</li><li>The case shows how I structure a decision. It is not a forecast.</li><li>The only real figures are in the Industry check on the first tab, with links to each source.</li></ul></div></div>
 </section>
 </main>
 <footer class="wrap foot">Demo with fictional data. Built by <a href="https://www.linkedin.com/in/manishvka">Manish Arora</a>.</footer>
@@ -306,6 +306,7 @@ const bottomUp=()=>sum(SIZING.bottom.map(r=>r[1]*r[2]*r[3]));
 </script>
 <script>
 const $=id=>document.getElementById(id), base=run();
+const CAUTIOUS={adoption:32,load:10,price:90,newMoney:60};
 const n0=v=>(v<-.5?'−':'')+Math.abs(Math.round(v)).toLocaleString('en-IN');
 const cr=v=>(v<-.5?'−':'')+'₹'+Math.abs(Math.round(v)).toLocaleString('en-IN')+' crore';
 const pc=v=>Math.round(v*100)+'%', yrs=v=>v===null?'Over 5 years':v.toFixed(1)+' years';
@@ -319,10 +320,10 @@ document.querySelectorAll('.view').forEach(v=>v.insertAdjacentHTML('afterbegin',
 
 /* 1. Answer */
 $('ansText').textContent=`Launch the ads business in stages, starting with a 90-day pilot, because it can earn ${cr(last.profit)} a year in profit by year 5 and pay back in ${yrs(base.payback)}.`;
-$('ansKpis').innerHTML=kpi('Year 5 ad revenue',cr(last.gross),'Base case')+kpi('Year 5 profit',cr(last.profit),pc(last.margin)+' of ad revenue')+kpi('Payback',yrs(base.payback),'From launch')+kpi('Most cash at risk',cr(-base.low),`${cr(A.setup)} set-up plus early losses`);
+$('ansKpis').innerHTML=kpi('Year 5 ad revenue',cr(last.gross),'Base case')+kpi('Year 5 profit',cr(last.profit),pc(last.margin)+' of ad revenue')+kpi('Payback',yrs(base.payback),'From launch')+kpi('Most cash out, base case',cr(-base.low),`Cautious case: ${cr(-run(CAUTIOUS).low)}`);
 $('reasons').innerHTML=[
  ['The prize is big enough.',`Three separate estimates of year 5 revenue land between ${cr(lowEst)} and ${cr(highEst)}.`],
- ['The money comes back.',`Total cash out peaks at ${cr(-base.low)}. By the end of year 5 the business is ${cr(last.cum)} ahead.`],
+ ['The money comes back.',`In the base case, cash out peaks at ${cr(-base.low)}. By the end of year 5 the business is ${cr(last.cum)} ahead.`],
  ['The biggest risk can be tested cheaply.',`The case fails if less than ${Math.round(flipNew)}% of ad spend is new money. The pilot measures this before the main spend.`]
 ].map((r,i)=>`<li><span class="n">${i+1}</span><div><b>${r[0]}</b><span>${r[1]}</span></div></li>`).join('');
 $('decision').innerHTML=['Approve ₹12 crore now for a 90-day pilot.','Hold the other ₹28 crore of set-up money until the day 90 gate.',`Agree the gate today: at least ${gate}% of pilot ad spend must be new money.`,'Name one accountable owner: a Head of Retail Media who reports to the CEO.'].map(x=>`<li>${x}</li>`).join('');
@@ -350,7 +351,7 @@ const CTL=[
  ['load','Ad load',4,24,1,v=>v+'%','Share of product slots that are ads. Above 12%, shoppers start to leave'],
  ['price','Price',60,140,1,v=>v===100?'Base':(v>100?'+':'−')+Math.abs(v-100)+'%',''],
  ['newMoney','New money',30,100,1,v=>v+'%','Ad spend not taken from existing trade support']];
-const PRE={Cautious:{adoption:32,load:10,price:90,newMoney:60},'Base case':{...BASE},Ambitious:{adoption:50,load:14,price:110,newMoney:75}};
+const PRE={Cautious:CAUTIOUS,'Base case':{...BASE},Ambitious:{adoption:50,load:14,price:110,newMoney:75}};
 let S={...BASE};
 $('controls').innerHTML=CTL.map(c=>`<div class="ctl"><label for="s-${c[0]}">${c[1]}<output id="o-${c[0]}" for="s-${c[0]}"></output></label><input type="range" id="s-${c[0]}" min="${c[2]}" max="${c[3]}" step="${c[4]}"><p id="p-${c[0]}">${c[6]}</p></div>`).join('');
 $('presets').innerHTML=Object.keys(PRE).map(k=>`<button class="btn" type="button" data-p="${k}">${k}</button>`).join('');
@@ -387,7 +388,7 @@ function drawPnl(){
   pts.forEach((p,i)=>{s+=`<circle cx="${x(i)}" cy="${y(p)}" r="4" fill="var(--bg)" stroke="var(--accent)" stroke-width="2"/><rect x="${x(i)-16}" y="${t}" width="32" height="${H-b-t}" fill="transparent" data-tip="${i?'End of year '+i:'Launch'}\n${cr(p)}"/>`+tx(x(i),H-8,i?(w<420?'Y':'Year ')+i:'Start')});
   s+=tx(x(5)+10,y(pts[5])+4,n0(pts[5]),'start','t');
   $('cashChart').innerHTML=svg(w,H,s,'Running cash position');
-  $('cashSub').textContent=`The lowest point is ${cr(m.low)}. That is the most cash at risk.`}
+  $('cashSub').textContent=`The lowest point is ${cr(m.low)}. That is the most cash out on these settings.`}
 }
 
 /* 5. Risks */
@@ -395,7 +396,7 @@ $('riskTable').innerHTML='<thead><tr><th>What went wrong</th><th>Risk</th><th>Ea
  ['Brands only moved their money.','They cut trade support to pay for ads, so the retailer gained little.','High','Trade support falls in the same quarter ad spend starts',`Set a trade support floor in every ad contract. Test it in the pilot, with a ${gate}% gate`,'Chief Commercial Officer'],
  ['Too few advertisers came.','The tool was hard to use and small sellers never tried it.','High','Fewer than half of pilot advertisers buy again','Start with 40 hand-picked brands, then open self-serve with starter credits','Head of Retail Media'],
  ['Brands could not see results.','Reports were late and nobody trusted them.','Medium','Brands ask for outside proof before renewing','Run control-group tests from day 1 and share one simple report','Head of Data'],
- ['Shoppers got annoyed.','Pages filled with ads and people bought less.','Medium','Sales per visit fall by more than 0.5%','Cap ad load at 12%. Only show ads that match the search','Chief Product Officer'],
+ ['Shoppers got annoyed.','Pages filled with ads and people bought less.','Medium','Sales per visit fall by more than 0.6%, the loss the model allows for','Cap ad load at 12%. Only show ads that match the search','Chief Product Officer'],
  ['Customer data was mishandled.','Data was used without clear consent, and the launch stopped.','Medium','Consent records are missing or out of date','Use only data with consent, never share names, and get legal sign-off first','Data Protection Officer']
 ].map((r,i)=>`<tr><th>${i+1}. ${r[0]}<small>${r[1]}</small></th><td data-l="Risk"><span><span class="pill ${r[2]==='High'?'r2':'a2'}">${r[2]}</span></span></td><td data-l="Early warning">${r[3]}</td><td data-l="Action">${r[4]}</td><td data-l="Owner">${r[5]}</td></tr>`).join('')+'</tbody>';
 const SENS=[['New money',m=>run({newMoney:70*m})],['Advertiser adoption',m=>run({adoption:40*m})],['Price',m=>run({price:100*m})],['Online visits',m=>run({},{traffic:m})],['Ad load',m=>run({load:12*m})],['People cost',m=>run({},{people:m})]].map(s=>({n:s[0],lo:s[1](.75).npv-base.npv,hi:s[1](1.25).npv-base.npv})).sort((a,b)=>Math.abs(b.hi-b.lo)-Math.abs(a.hi-a.lo));
@@ -429,7 +430,7 @@ $('msTable').innerHTML='<thead><tr><th>Day</th><th>Milestone</th><th>Pass mark</
  ['Day 30','Gate 1: ready to build','Ad tool chosen and 15 brands signed','Head of Retail Media'],
  ['Day 45','Gate 2: ready to go live','40 brands in talks, 25 signed, and consent signed off by Legal','Chief Technology Officer'],
  ['Day 60','First read-out','Ads live for two weeks and sales per visit steady','Head of Data'],
- ['Day 90','Gate 3: scale, extend or stop',`At least ${gate}% new money, half of the brands buying again, and sales per visit down by no more than 0.5%`,'Board']
+ ['Day 90','Gate 3: scale, extend or stop',`At least ${gate}% new money, half of the brands buying again, and sales per visit down by no more than 0.6%`,'Board']
 ].map(r=>`<tr><th>${r[0]}</th><td data-l="Milestone">${r[1]}</td><td data-l="Pass mark">${r[2]}</td><td data-l="Owner">${r[3]}</td></tr>`).join('')+'</tbody>';
 
 /* 7. How */

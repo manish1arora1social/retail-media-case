@@ -2,7 +2,7 @@
 
 An interactive business case: should a large Indian omnichannel retailer launch its own ads business?
 
-**Demo with fictional data.** The retailer does not exist. No figure comes from a real company or market report. Money is in ₹ crore (1 crore = 10 million).
+**Demo with fictional data.** The retailer does not exist. No number in the model comes from a real company or market report. The only real figures are in the Industry check on the first tab, with sources. Money is in ₹ crore (1 crore = 10 million).
 
 **Live page:** https://manishvka.pages.dev/retail-media
 
@@ -23,7 +23,7 @@ An interactive business case: should a large Indian omnichannel retailer launch 
 ## Base case
 
 - Year 5 ad revenue is ₹365 crore and profit is ₹114 crore.
-- Payback takes 3.3 years, and the most cash at risk is ₹59 crore.
+- Payback takes 3.3 years, and the most cash out is ₹59 crore in the base case.
 - The answer flips to "do not launch" if less than 58% of ad spend is new money.
 
 ## How it is built
